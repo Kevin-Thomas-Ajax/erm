@@ -1,0 +1,15 @@
+@use '@angular/material' as mat;
+
+html { color-scheme: light; @include mat.theme((color: (theme-type: light, primary: mat.$azure-palette, tertiary: mat.$blue-palette), typography: Roboto, density: 0)); }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #f4f7fb; color: #172033; font-family: 'DM Sans', Roboto, sans-serif; }
+button, input { font: inherit; }
+a { color: inherit; }
+.page-content { max-width: 1440px; margin: 0 auto; padding: 28px clamp(16px, 3vw, 38px); }
+.page-heading { margin: 0 0 6px; font: 800 28px/1.2 'Manrope', sans-serif; letter-spacing: -0.03em; }
+.page-subtitle { margin: 0; color: #69758a; }
+.state-card { padding: 24px; border-radius: 14px; background: #fff; border: 1px solid #e6ebf2; }
+.error-text { color: #b42318; }
+.muted { color: #69758a; }
+.success-snackbar .mdc-snackbar__surface { background: #1e6952 !important; color: #fff !important; }
+.error-snackbar .mdc-snackbar__surface { background: #9b352c !important; color: #fff !important; }

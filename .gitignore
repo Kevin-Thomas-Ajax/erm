@@ -1,0 +1,37 @@
+target/
+.idea/
+.vscode/
+*.iml
+.env
+*.log
+
+# Java
+*.class
+*.jar
+*.war
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# OS files
+.DS_Store
+Thumbs.db
